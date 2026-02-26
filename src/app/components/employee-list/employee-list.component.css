@@ -1,0 +1,151 @@
+body {
+  background-color: #f4f6f9;
+}
+
+/* Page Container */
+:host {
+  display: block;
+  padding: 20px;
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1f2d3d;
+  margin-bottom: 25px;
+}
+
+/* Search Box Container */
+input[type="text"] {
+  margin-bottom: 25px;   /* ✅ Space between search and table */
+  display: block;
+  width: 350px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 10px rgba(74, 144, 226, 0.3);
+  transform: scale(1.02);
+}
+
+/* Table Container */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Table Header */
+th {
+  background: linear-gradient(135deg, #1976d2, #4a90e2);
+  color: white;
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* Table Rows */
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Row Hover Effect */
+tr:hover {
+  background-color: #f1f7ff;
+  transition: 0.2s ease-in-out;
+}
+
+/* Action Links */
+a {
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 8px;
+  padding: 5px 8px;
+  border-radius: 6px;
+}
+
+/* View Button */
+a:first-of-type {
+  background-color: #3498db;
+  color: white;
+}
+
+a:first-of-type:hover {
+  background-color: #217dbb;
+}
+
+/* Edit Button */
+a:nth-of-type(2) {
+  background-color: #f39c12;
+  color: white;
+}
+
+a:nth-of-type(2):hover {
+  background-color: #d68910;
+}
+
+/* Delete Button */
+button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #c0392b;
+  transform: scale(1.1);
+}
+
+/* Add Employee Button */
+a[routerLink="/add"] {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 16px;
+  background: #2ecc71;
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+a[routerLink="/add"]:hover {
+  background: #27ae60;
+  transform: translateY(-3px);
+}
+
+/* ✅ Mobile Responsive */
+@media (max-width: 768px) {
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+  }
+
+  /* Stack buttons nicely */
+  td a,
+  td button {
+    display: block;
+    margin-bottom: 5px;
+  }
+}

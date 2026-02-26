@@ -1,0 +1,36 @@
+<h2>Employee Form</h2>
+
+<form [formGroup]="employeeForm" (ngSubmit)="onSubmit()">
+
+  Name:
+  <input formControlName="name">
+  <div *ngIf="employeeForm.get('name')?.invalid && employeeForm.get('name')?.touched">
+    Name is required
+  </div>
+
+  <br><br>
+
+  Email:
+  <input formControlName="email">
+  <div *ngIf="employeeForm.get('email')?.invalid && employeeForm.get('email')?.touched">
+    Enter valid email
+  </div>
+
+  <br><br>
+
+  Department:
+  <input formControlName="department">
+
+  <br><br>
+
+  Salary:
+  <input type="number" formControlName="salary">
+  <div *ngIf="employeeForm.get('salary')?.invalid && employeeForm.get('salary')?.touched">
+    Minimum salary 1000
+  </div>
+
+  <br><br>
+
+  <button type="submit">Save</button>
+
+</form>
